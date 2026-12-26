@@ -8,7 +8,9 @@ has three trials, and the last one is an Eclipse with a rule of its own.
 
 ## Play
 
-Open `index.html` in any modern browser. The whole game is that one file and it
+Play in the browser: https://par55555.github.io/nine-moons/
+
+Or download the repository and open `index.html` in any modern browser. The whole game is that one file and it
 runs offline. Settings, your saved run and the Almanac are kept in the browser's
 local storage.
 
@@ -45,3 +47,8 @@ python app/nine_moons.py
   changed to fit the game.
 - Typefaces: IM Fell English and IM Fell English SC by Igino Marini, and Hanken
   Grotesk by Hanken Design Co., all under the SIL Open Font License 1.1.
+
+## License
+
+The game's code is released under the MIT License (see `LICENSE`). The embedded
+icons and typefaces keep their own licenses, listed under Credits.
